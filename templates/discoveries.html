@@ -1,0 +1,21 @@
+<h1>Astronomical Discoveries</h1>
+
+<table border="1" cellpadding="5">
+  <tr>
+    <th>Discovery</th>
+    <th>Year</th>
+    <th>Note</th>
+  </tr>
+
+  {% for d in discoveries %}
+  <tr {% if d.year > 1800 %} style="background-color: #d1f2eb;" {% endif %}>
+    <td>{{ d.name }}</td>
+    <td>{{ d.year }}</td>
+    <td>
+      {% if d.year > 1800 %}
+        Modern discovery
+      {% endif %}
+    </td>
+  </tr>
+  {% endfor %}
+</table>

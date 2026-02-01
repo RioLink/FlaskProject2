@@ -1,0 +1,12 @@
+<h1>Philosophical Quotes</h1>
+<ul>
+{% for author, quote in quotes.items() %}
+  <li>
+    {% if author == "Сократ" %}
+      <strong>{{ author }}: "{{ quote }}"</strong>
+    {% else %}
+      {{ author }}: "{{ quote }}"
+    {% endif %}
+  </li>
+{% endfor %}
+</ul>
